@@ -1,0 +1,132 @@
+/* Geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+ .btn-contato button {
+  padding: 10px 40px;
+  font-size: 18px;
+  font-weight: 600px;
+  color: #5e2226;
+  background-color: #feffe9;
+  border: 0;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.flex {
+  display: flex;
+}
+
+body {
+  background-color: #3e000c;
+  height: 100vh;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  padding-top: 40px 4%;
+}
+
+header > .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header a {
+  color: #feffe9;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+header a:hover {
+  color: #feffe9;
+  transform: scale(1.05);
+}
+
+header nav ul {
+  list-style-type: none;
+}
+
+header nav ul li {
+  font-size: 20px;
+  display: inline-block;
+  padding: 0 40px;
+}
+
+.btn-contato button:hover {
+  box-shadow: 0px 0px 8px #feffe9;
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+.img-logo {
+  padding: 0;
+  width: 300px;
+  height: 300px;
+  display: flex;
+}
+
+/* Topo site */
+
+.img-topo img {
+  height: 540px;
+  width: 540px;
+}
+
+section.topo-site {
+  padding: 40px 4%;
+}
+
+section.topo-site .flex {
+  align-items: center;
+  justify-content: center;
+  gap: 90px;
+}
+
+.topo-site h1 {
+  font-size: 32px;
+  color: #feffe9;
+  line-height: 40px;
+}
+
+.topo-site .texto-topo h1 span {
+  color: #770008;
+  font-size: 58px;
+  font-family: "inconsolata", monospace;
+}
+
+.topo-site .texto-topo p {
+  color: #feffe9;
+  font-size: 20px;
+  line-height: 30px;
+  margin: 40px 0;
+  text-align: justify;
+}
+
+.topo-site .img-topo img{
+  position: relative;
+  animation: flutuate 2s ease-in-out infinite alternate;
+
+
+}
+
+@keyframes flutuate{
+  0%{
+    top: 0;
+  }
+  100%{
+    top: 30px;
+  }
+}
+

@@ -32,6 +32,19 @@ body {
   margin: 0 auto;
 }
 
+h2.titulo{
+  color: #feffe9;
+  font-size: 38px;
+  text-align: center;
+  font-family: "inconsolata", monospace;
+}
+
+h2.titulo span {
+  color: #770008;
+  font-size: 38px;
+  font-family: "inconsolata", monospace;
+}
+
 /* Header */
 header {
   padding-top: 40px 4%;
@@ -49,6 +62,7 @@ header a {
   display: inline-block;
   transition: 0.2s;
 }
+
 
 header a:hover {
   color: #feffe9;
@@ -129,4 +143,35 @@ section.topo-site .flex {
     top: 30px;
   }
 }
+
+
+/* Especialidades do site */
+
+section.especialidades-site {
+  padding: 40px 4%;
+  background-color: #470008;
+  margin-top: 40px;
+  
+}
+
+especialidades-site .flex {
+  justify-content: space-around;
+  display: inline-block;
+
+}
+
+.especialidades-site .especialidades-box {
+  color: #feffe9;
+  padding: 40px;
+  text-align: center;
+}
+.especialidades-site .especialidades-box i {
+  font-size: 70px;
+  color: #feffe9;
+}
+
+
+
+
+
 
